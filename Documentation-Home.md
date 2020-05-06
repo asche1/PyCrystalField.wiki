@@ -10,7 +10,7 @@ It can:
 
 ## Getting Started
 
-To download and use PyCrystalField, download PyCrystalField.py and the pcf_lib directory. PyCrystalField requires Python 3 and scipy to be installed.
+To download and use PyCrystalField, download [PyCrystalField.py](https://github.com/asche1/PyCrystalField) and the pcf_lib directory. The pcf_lib directory must be in the same folder as PyCrystalField. PyCrystalField requires Python 3 and scipy to be installed.
 
 A tutorial on using PyCrystalField can be found here.
 
