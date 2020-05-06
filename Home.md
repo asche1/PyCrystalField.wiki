@@ -1,12 +1,6 @@
 ## Welcome to the PyCrystalField!
 
 PyCrystalField is python-implemented software for calculating crystal-electric field Hamiltonians of magnetic ions.
-It is designed to be operated from a Python script, and gives maximum flexibility in fitting and point-charge modeling.
-It can:
-* Create electrostatic point-charge models, importing ligand locations from a .cif file
-* Fit either point-charge model parameters or CEF parameters to any kind of data
-* Calculate observable quantities, like neutron spectrum, magnetization, or susceptibility.
-* Carry out modeling and calculations in either the J (weak coupling) basis or the LS (intermediate coupling) basis.
 
 ## Getting Started
 
