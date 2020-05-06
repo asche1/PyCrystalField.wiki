@@ -1,4 +1,4 @@
-## Welcome to the PyCrystalField!
+## Welcome to PyCrystalField
 
 PyCrystalField is python-implemented software for calculating crystal-electric field Hamiltonians of magnetic ions.
 
