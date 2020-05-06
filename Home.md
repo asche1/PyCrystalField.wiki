@@ -14,7 +14,7 @@ To download and use PyCrystalField, download [PyCrystalField.py](https://github.
 
 A description of the PyCrystalField workflow can be found [here](https://github.com/asche1/PyCrystalField/wiki/Workflow).
 
-Simple examples of use can be found [here](https://github.com/asche1/PyCrystalField/tree/master/examples).
+Examples of use can be found [here](https://github.com/asche1/PyCrystalField/tree/master/examples).
 
 ## Documentation
 
