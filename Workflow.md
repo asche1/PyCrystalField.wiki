@@ -11,7 +11,7 @@ There are three basic operations that PyCrystalField carries out: building a CEF
 
 PyCrystalField can build a crystal field Hamiltonian in two ways: directly define CEF parameters, or build a point charge model.
 
-## Defining CEF Parameters
+## Method A: Defining CEF Parameters
 
 There are two ways to build a CEF Hamiltonian from CEF parameters:
 1. **Call ```CFLevels.Bdict(ion, Bdict)```**  *(recommended method)*  
@@ -23,7 +23,7 @@ There are two ways to build a CEF Hamiltonian from CEF parameters:
 
 Note there is also a third way `CFLevels.Hamiltonian(H)`, where one provides a Hamiltonian matrix `H` as an input. This method is only meant for use when building CEF Hamiltonians within fit functions (it reduces the number of operations).
 
-## Building a point charge model
+## Method B: Building a point charge model
 
 PyCrystalField can construct a point charge model two ways:
 1. **Import structure from a .cif file using `importCIF(ciffile, mag_ion)`** *(recommended method)*  
