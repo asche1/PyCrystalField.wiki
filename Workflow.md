@@ -26,7 +26,7 @@ Note there is also a third way `CFLevels.Hamiltonian(H)`, where one provides a H
 ## Method B: Building a point charge model
 
 PyCrystalField can construct a point charge model two ways:
-1. **Import structure from a .cif file using `importCIF(ciffile, mag_ion)`** *(recommended method)*  
+1. **Import structure from a .cif file using [`importCIF(ciffile, mag_ion)`](https://github.com/asche1/PyCrystalField/wiki/importCIF)** *(recommended method)*  
 One must specify the cif file and the name of the central ion, and PyCrystalField automatically aligns the axes along the symmetry directions to minimize the number of CEF parameters. One can also specify custom axes, which basis to calculate, the number of nearest neighbors, etc.
 
 2. Create an instance of `Ligands(ion, ligandPos, latticeParams, ionPos)`, and then use the `Ligands.PointChargeModel` function. [add hyperlinks]
