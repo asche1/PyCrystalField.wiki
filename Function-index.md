@@ -15,5 +15,5 @@ Class | Description
 Function | Description
 ------------ | -------------
 `importCIF` | Builds point charge model from `.cif` file
-`WybourneToStevens` | Converts CEF operators from the Wybourne formalism to the Stevens formalism
+`WybourneToStevens` | Converts CEF parameters from the Wybourne formalism to the Stevens formalism
 
