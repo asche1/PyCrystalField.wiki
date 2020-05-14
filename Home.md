@@ -12,4 +12,4 @@ Examples of use can be found [here](https://github.com/asche1/PyCrystalField/tre
 
 ## Documentation
 
-For documentation on individual functions, click here [to-be-added].
+For documentation on individual functions, click [here](https://github.com/asche1/PyCrystalField/wiki/Function-index).
