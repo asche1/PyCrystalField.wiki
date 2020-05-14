@@ -15,5 +15,5 @@ Class | Description
 Function | Description
 ------------ | -------------
 `importCIF` | Builds point charge model from `.cif` file
-`WybourneToStevens` | Converts CEF parameters from the Wybourne formalism to the Stevens formalism
+[`WybourneToStevens`](https://github.com/asche1/PyCrystalField/wiki/WybourneToStevens) | Converts CEF parameters from the Wybourne formalism to the Stevens formalism
 
