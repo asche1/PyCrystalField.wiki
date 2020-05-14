@@ -14,7 +14,7 @@ Class | Description
 
 Function | Description
 ------------ | -------------
-`importCIF` | Builds point charge model from `.cif` file
+[`importCIF`](https://github.com/asche1/PyCrystalField/wiki/importCIF) | Builds point charge model from `.cif` file
 
 ### Other useful functions
 
