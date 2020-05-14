@@ -1,7 +1,7 @@
 # Ligands.PointChargeModel
 
 ```python
-Ligands(self, symequiv=None, LigandCharge=-2, IonCharge=3, printB = True, 
+Ligands.PointChargeModel(self, symequiv=None, LigandCharge=-2, IonCharge=3, printB = True, 
                             suppressminusm = False, ionL=None)
 ```
 Create a point-charge model `CFLevels` object from the defined ligand locations and charges.
