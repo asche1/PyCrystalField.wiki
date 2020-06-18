@@ -28,4 +28,4 @@ Function | Description
 [rotateLigandsZ](https://github.com/asche1/PyCrystalField/wiki/Ligands.rotateLigandsZ) | rotate ligands about the Z axis
 [exportCif](https://github.com/asche1/PyCrystalField/wiki/Ligands.exportCif) | export a .cif file with the ligands (convenient for visualizing the local coordinate frame)
 [PointChargeModel](https://github.com/asche1/PyCrystalField/wiki/Ligands.PointChargeModel) | create a point charge CEF model based on the ligand environment
-FitCharges | fit effective point charges to data. (To fit charge locations, one must use the CFLevels fit functions.)
+[FitCharges](https://github.com/asche1/PyCrystalField/wiki/Ligands.FitCharges) | fit effective point charges to data. (To fit charge locations, one must use the CFLevels fit functions.)
