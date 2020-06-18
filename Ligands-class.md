@@ -25,7 +25,7 @@ if None, it sets a=b=c=1 and alpha=beta=gamma=90.
 Function | Description
 ---------|-----------
 [rotateLigands](https://github.com/asche1/PyCrystalField/wiki/Ligands.rotateLigands) | rotate ligands to align along a new Z axis
-rotateLigandsZ | rotate ligands about the Z axis
+[rotateLigandsZ](https://github.com/asche1/PyCrystalField/wiki/Ligands.rotateLigandsZ) | rotate ligands about the Z axis
 exportCif | export a .cif file with the ligands (convenient for visualizing the local coordinate frame)
 [PointChargeModel](https://github.com/asche1/PyCrystalField/wiki/Ligands.PointChargeModel) | create a point charge CEF model based on the ligand environment
 FitCharges | fit effective point charges to data. (To fit charge locations, one must use the CFLevels fit functions.)
