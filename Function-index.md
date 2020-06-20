@@ -6,7 +6,7 @@
 Class | Description
 ------------ | -------------
 [`Ligands`](https://github.com/asche1/PyCrystalField/wiki/Ligands-class) | Stores the ligands and performs point-charge calculations
-`CFLevels` | Builds CEF Hamiltonian and calculates properties
+[`CFLevels`](https://github.com/asche1/PyCrystalField/wiki/CFLevels-class) | Builds CEF Hamiltonian and calculates properties
 `LS_Ligands` | Stores the ligands and performs point-charge calculations
 `LS_CFLevels` | Builds CEF Hamiltonian and calculates properties
 
