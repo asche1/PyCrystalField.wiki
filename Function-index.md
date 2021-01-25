@@ -21,5 +21,5 @@ Function | Description
 Function | Description
 ------------ | -------------
 [`WybourneToStevens`](https://github.com/asche1/PyCrystalField/wiki/WybourneToStevens) | Converts CEF parameters from the Wybourne formalism to the Stevens formalism
-['rescaleCEF'](https://github.com/asche1/PyCrystalField/wiki/rescaleCEF/_edit) | rescales CEF parameters from one RE ion to another
+[`rescaleCEF`](https://github.com/asche1/PyCrystalField/wiki/rescaleCEF/_edit) | rescales CEF parameters from one RE ion to another
 
