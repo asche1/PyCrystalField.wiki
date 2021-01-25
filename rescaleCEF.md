@@ -1,0 +1,1 @@
+rescaleCEF(ion1, ion2, B, n)
