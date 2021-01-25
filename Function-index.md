@@ -15,11 +15,11 @@ Class | Description
 Function | Description
 ------------ | -------------
 [`importCIF`](https://github.com/asche1/PyCrystalField/wiki/importCIF) | Builds point charge model from `.cif` file
-'rescaleCEF' | rescales CEF parameters from one RE ion to another
 
 ### Other useful functions
 
 Function | Description
 ------------ | -------------
 [`WybourneToStevens`](https://github.com/asche1/PyCrystalField/wiki/WybourneToStevens) | Converts CEF parameters from the Wybourne formalism to the Stevens formalism
+['rescaleCEF'](https://github.com/asche1/PyCrystalField/wiki/rescaleCEF/_edit) | rescales CEF parameters from one RE ion to another
 
