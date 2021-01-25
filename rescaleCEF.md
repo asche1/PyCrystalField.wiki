@@ -17,4 +17,4 @@ Scale the CEF parameters from one rare earth ion to another
 * scaled CEF parameter from Ion1 to Ion2.
 
 ## WARNING:
-This method should be used with caution. It is only accurate for neighbors on the periodic table (See W. T. Carnall, G. L. Goodman, K. Rajnak, and R. S. Rana, The Journal of Chemical Physics 90, 3443 (1989)), and even then it is not very accurate.
+This method should be used with caution. It is only accurate for neighbors on the periodic table (See W. T. Carnall, G. L. Goodman, K. Rajnak, and R. S. Rana, The Journal of Chemical Physics 90, 3443 (1989) https://doi.org/10.1063/1.455853), and even then it is not very accurate.
