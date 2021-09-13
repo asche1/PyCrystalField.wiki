@@ -1,7 +1,7 @@
 # WybourneToStevens
 
 ```python
-WybourneToStevens(ion, Adict)
+WybourneToStevens(ion, Adict, LS=False)
 ```
 Convert Wybourne CEF parameters to the Stevens formalism.
 
@@ -9,6 +9,7 @@ Convert Wybourne CEF parameters to the Stevens formalism.
 
 * `ion`: ion of CEF parameters (currently only for rare-earth ions)
 * `Adict`: a dictionary of Wybourne CEF parameters with `Anm` as the keys.
+* `LS`: a binary (default False) to specify whether the Stevens operators will be for an effective J or LS state.
 
 ## Returns
 
